@@ -1,5 +1,5 @@
-# letsdefend-soc-investigations
-
+# LetsDefend SOC Investigations
+ 
 Three alert investigations from the LetsDefend SOC simulation, written up the way an L1/L2 analyst would hand them over: verdict, timeline, evidence, MITRE ATT&CK mapping, IOCs and remediation.
  
 ![Platform](https://img.shields.io/badge/Platform-LetsDefend-1f6feb?style=for-the-badge)
@@ -11,13 +11,13 @@ Three alert investigations from the LetsDefend SOC simulation, written up the wa
 ---
  
 ## Cases at a glance
-
-| # | Case | Scenario | Verdict | Key techniques |
-|---|------|----------|---------|----------------|
-| 1 | **SOC163** | Suspicious `certutil.exe` usage: post-exploitation discovery, tool download, subnet scanning | True Positive, host contained | T1218, T1105, T1046, T1552.001, T1059.001 |
-| 2 | **SOC176** | RDP brute force leading to a rogue local admin account | True Positive | T1110, T1021.001, T1136.001, T1078 |
-| 3 | **Phishing to persistence** | Spoofed email, payload execution, scheduled task persistence | True Positive | T1566.002, T1204.002, T1053.005 |
-
+ 
+| # | Case | Scenario | Verdict | Key techniques | images |
+|---|------|----------|---------|----------------|--------|
+| 1 | **SOC163** | Suspicious `certutil.exe` usage: post-exploitation discovery, tool download, subnet scanning | True Positive, host contained | T1218, T1105, T1046, T1552.001, T1059.001 | [PDF](reports/SOC163_Certutil_Abuse.pdf) |
+| 2 | **SOC176** | RDP brute force leading to a rogue local admin account | True Positive | T1110, T1021.001, T1136.001, T1078 | [PDF](reports/SOC176_RDP_Brute_Force.pdf) |
+| 3 | **Phishing to persistence** | Spoofed email, payload execution, scheduled task persistence | True Positive | T1566.002, T1204.002, T1053.005 | [PDF](reports/Phishing_Scheduled_Task_Persistence.pdf) |
+ 
 ---
  
 ## Skills demonstrated
@@ -229,3 +229,4 @@ letsdefend-soc-investigations/
 ---
  
 *Atharva Humane | CompTIA Security+ (SY0-701) | [LinkedIn](http://www.linkedin.com/in/atharva-humane-6715232b3)*
+ 
