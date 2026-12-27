@@ -205,21 +205,8 @@ All findings came from static log inspection and header analysis, without detona
 - **Eradication:** Delete the scheduled task and its XML template, remove the executable, purge the email from all mailboxes.
 - **Blocking:** Block the sender, the SMTP IP, the malicious download URL and the payload hash (once collected). Enforce strict SPF, DKIM and DMARC reject policies at the email gateway.
  
-### Limitations
-The file hash (MD5/SHA-256) was not recorded during this walkthrough, and the Network, Terminal and Browser History tabs were not checked for secondary downloads or C2 activity.
- 
----
- 
-## Repository structure
- 
-```
-letsdefend-soc-investigations/
-├── README.md
-└── reports/
-    ├── SOC163_Certutil_Abuse.pdf
-    ├── SOC176_RDP_Brute_Force.pdf
-    └── Phishing_Scheduled_Task_Persistence.pdf
-```
+
+
  
 ## Related work
  
